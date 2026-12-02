@@ -1,0 +1,199 @@
+/* --- تنظیمات کلی --- */
+:root {
+    --navy: #002B5C;
+    --teal: #008080;
+    --text-dark: #333333;
+    --bg-light: #F8F9FA;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: var(--teal);
+}
+
+/* --- Header --- */
+header {
+    background-color: #ffffff;
+    border-bottom: 3px solid var(--navy);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    height: 60px; /* ارتفاع لوگو را بر اساس نیاز تنظیم کنید */
+}
+
+.brand-text h1 {
+    font-size: 1.2rem;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.brand-text p {
+    font-size: 0.8rem;
+    color: var(--teal);
+    font-weight: 400;
+}
+
+nav a {
+    margin-left: 20px;
+    color: var(--navy);
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--teal);
+}
+
+.btn-nav {
+    background-color: var(--navy);
+    color: #fff !important;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.btn-nav:hover {
+    background-color: var(--teal);
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #ffffff;
+    color: var(--navy);
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+/* --- Sections --- */
+.section {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+.section-title {
+    text-align: center;
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.section-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/* --- Grid & Cards --- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 4px solid var(--teal);
+}
+
+.card h4 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* --- Team --- */
+.team-member {
+    text-align: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.team-member h4 {
+    color: var(--navy);
+    font-size: 1.3rem;
+}
+
+.role {
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--navy);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
