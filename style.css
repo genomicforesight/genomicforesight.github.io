@@ -197,3 +197,72 @@ footer {
     padding: 20px 0;
     font-size: 0.9rem;
 }
+
+
+/* --- Team Grid --- */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.team-card {
+    background: #ffffff;
+    padding: 30px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    border-top: 4px solid var(--navy);
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--teal);
+}
+
+.avatar-placeholder {
+    width: 80px;
+    height: 80px;
+    background-color: var(--bg-light);
+    color: var(--teal);
+    border: 2px solid var(--teal);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 15px auto;
+}
+
+.team-card h4 {
+    color: var(--navy);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.team-card .role {
+    color: var(--teal);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    min-height: 40px; /* برای هم‌ترازی کارت‌ها */
+}
+
+.team-card .bio {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.team-card .email {
+    font-size: 0.85rem;
+    color: var(--navy);
+    font-weight: 500;
+    background: var(--bg-light);
+    padding: 5px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    }
